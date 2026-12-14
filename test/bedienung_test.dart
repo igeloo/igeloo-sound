@@ -210,6 +210,8 @@ void main() {
     await starten(t, 'voll', schrift: 2, groesse: const Size(320, 600));
     await t.tap(find.bySemanticsLabel('Einstellungen'));
     await t.pumpAndSettle();
+    await antippen(t, 'Quellcode');
+    expect(find.textContaining('nicht öffnen'), findsNothing);
     await antippen(t, 'Datenschutz');
     expect(find.textContaining('sammelt keine Daten'), findsOneWidget);
     expect(find.textContaining('igeloo.app@gmail.com'), findsWidgets);

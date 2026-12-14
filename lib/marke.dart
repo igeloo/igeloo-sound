@@ -3,13 +3,16 @@ import 'package:flutter/material.dart';
 import 'ui.dart';
 
 const appName = 'Igeloo Sound Connect';
-const appVersion = '1.0.12';
+const appVersion = '1.0.13';
 
 /// Fassung für Google Play (igeloo-sound-play-bauen.ps1). Dort sind Links zu anderen Bezahlwegen eingeschränkt.
 const fuerPlay = bool.fromEnvironment('PLAY');
 
 /// Seite zum Spenden. Leer: Der Punkt in den Einstellungen fehlt.
 String spendenLink = fuerPlay ? '' : 'https://ko-fi.com/igeloo';
+
+/// Öffentlicher Quellcode. Die Lizenz GPL 3.0 verlangt, dass ihn jeder bekommen kann.
+const quellcodeLink = 'https://github.com/igeloo/igeloo-sound';
 
 /// Empfänger für Feedback. Steht für alle sichtbar in der App. Leer: Der Punkt fehlt.
 String feedbackMail = 'igeloo.app@gmail.com';

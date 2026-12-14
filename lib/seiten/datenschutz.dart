@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../ui.dart';
 
-/// Derselbe Text steht in docs/index.html. Immer beide ändern.
+/// Derselbe Text steht in play/datenschutz.html. Immer beide ändern.
 const datenschutzTexte = [
   ('Kurz gesagt', 'Igeloo Sound Connect sammelt keine Daten über dich. Die App hat keinen Internetzugang, keine Werbung, keine Statistik und braucht kein Konto.'),
   ('Was auf deinem Handy gespeichert wird', 'Deine Einstellungen, Name, Modell und Bluetooth-Adresse deiner Kopfhörer, der letzte Akkustand mit Uhrzeit, die gelernte Laufzeit und Schlüssel, mit denen die App die Signale deiner eigenen Kopfhörer lesen kann. Diese Daten liegen im geschützten Speicher der App. Niemand sonst bekommt sie, auch ich nicht.'),

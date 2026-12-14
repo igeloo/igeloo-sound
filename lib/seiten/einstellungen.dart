@@ -143,10 +143,11 @@ class EinstellungenSeite extends StatelessWidget {
         SliverToBoxAdapter(
           child: Gruppe(
             titel: 'Info',
-            fusszeile: 'Unabhängiges Projekt ohne Verbindung zu Apple. Nutzt Code aus CAPod und LibrePods und steht unter der Lizenz GPL 3.0. Den Quellcode bekommst du auf Anfrage an $feedbackMail. Schrift: Inter (OFL).',
+            fusszeile: 'Unabhängiges Projekt ohne Verbindung zu Apple. Nutzt Code aus CAPod und LibrePods und steht unter der Lizenz GPL 3.0. Schrift: Inter (OFL).',
             kinder: [
               Zeile(titel: 'Kopfhörer', untertitel: s.modell ?? 'Noch nicht erkannt'),
               Zeile(titel: 'Datenschutz', pfeil: true, onTap: () => oeffne(context, const DatenschutzSeite())),
+              Zeile(titel: 'Quellcode', untertitel: 'Öffnet GitHub im Browser', pfeil: true, onTap: () => _link(context, quellcodeLink, 'Die Seite ließ sich nicht öffnen.')),
             ],
           ),
         ),
