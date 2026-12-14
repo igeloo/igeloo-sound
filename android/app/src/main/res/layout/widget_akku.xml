@@ -1,0 +1,47 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/karte"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/widget_karte"
+    android:gravity="center_vertical"
+    android:orientation="vertical"
+    android:padding="16dp">
+    <TextView
+        android:id="@+id/name"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:text="Kopfhörer"
+        android:textColor="@color/widget_text2"
+        android:textSize="13sp"/>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp">
+        <TextView
+            android:id="@+id/links"
+            style="@style/WidgetZahl"
+            android:text="Links  –"/>
+        <TextView
+            android:id="@+id/rechts"
+            style="@style/WidgetZahl"
+            android:text="Rechts  –"/>
+    </LinearLayout>
+    <TextView
+        android:id="@+id/gehaeuse"
+        style="@style/WidgetZahl"
+        android:layout_width="match_parent"
+        android:layout_weight="0"
+        android:layout_marginTop="8dp"
+        android:text="Case  –"/>
+    <ProgressBar
+        android:id="@+id/balken"
+        style="@android:style/Widget.Material.ProgressBar.Horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="6dp"
+        android:layout_marginTop="6dp"
+        android:importantForAccessibility="no"
+        android:max="100"
+        android:progressDrawable="@drawable/widget_balken"/>
+</LinearLayout>

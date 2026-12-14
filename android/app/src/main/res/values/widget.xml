@@ -1,0 +1,14 @@
+<resources>
+    <color name="widget_karte">#FFFFFF</color>
+    <color name="widget_text">#000000</color>
+    <color name="widget_text2">#6C6C70</color>
+    <style name="WidgetZahl">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:textColor">@color/widget_text</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+</resources>
